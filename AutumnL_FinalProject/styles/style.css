@@ -1,0 +1,267 @@
+@font-face {
+	font-family: Display;
+	src: url("../fonts/Share_Tech/ShareTech-Regular.ttf");
+	font-weight: lighter;
+	font-style: normal;
+}
+
+body {
+	background-color: #f0f9ff;
+}
+
+h1 {
+	font-family: Display;
+	font-size: 5em;
+	color: #211804;
+	text-align: center;
+	margin-bottom:30px;
+}
+
+.index-header {
+	font-family: Display;
+	font-size: 30px;
+	color: #971E06;
+}
+
+.index-info {
+	font-family: Display;
+	font-size: 30px;
+	color: #d95121;
+}
+
+.nav-bar {
+	display: grid;
+	grid-template-columns: repeat(4, 300px);
+	justify-content: space-evenly;
+	align-content: space-evenly;
+	height: 110px;
+	background-color: #211804;
+}
+
+.nav-item {
+	font-family: Display;
+	font-size: 35px;
+	color: #f0f9ff;
+}
+a:link {
+	color: #f0f9ff;
+}
+a:visited {
+	color: #ff9a45;
+}
+a:hover {
+  color: #a1d2ff;
+}
+a:active {
+  color: #1a7f03;
+}
+
+#dark-light-mode {
+	margin: 7px;
+	background-color: #a1d2ff;
+	border: 1px solid #211804;
+	border-radius: 10px;
+	font-size: 30px;
+	cursor: pointer;
+}
+
+.index-container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	justify-content: space-around;
+	align-content: space-evenly;
+	margin: 10px;
+}
+
+
+.compositions-container {
+	display: grid;
+	grid-template-columns: repeat(3, 400px);
+    justify-content: space-evenly;
+    
+}
+
+.songs {
+	width: 90%;
+	height: 90%;
+	margin: 30px;
+	color: #6dabff;
+	font-family: Display;
+	font-size: 30px;
+}
+
+.performance-container {
+	display: grid;
+	grid-template-columns: repeat(2, 700px);
+	place-items: center;
+}
+
+.performance-header {
+	font-family: Display;
+	font-size: 30px;
+	color: #0C3D01;
+	text-align: center;
+}
+
+.performance-content {
+	font-family: Display;
+	font-size: 25px;
+	color: #1a7f03;
+	text-align: center;
+	margin-top: 0px;
+}
+
+#performance-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  height: 80%;
+}
+
+#textarea {
+	margin: 20px;
+	width: 90%;
+	height: 90%;
+}
+
+.performance-photos {
+	font-family: Display;
+	font-size: 20px;
+	color: #0C3D01;
+	text-align: center;
+
+}
+
+
+
+
+@media only screen and (min-width: 1000px)
+
+h1 {
+	font-size: 5em;
+	color: #211804;
+	text-align: center;
+	margin-bottom:30px;
+}
+
+.index-header {
+	font-family: Display;
+	font-size: 30px;
+	color: #971E06;
+}
+
+.index-info {
+	font-family: Display;
+	font-size: 30px;
+	color: #d95121;
+}
+
+.nav-bar {
+	display: grid;
+	grid-template-columns: repeat(4, 300px);
+	justify-content: space-evenly;
+	align-content: space-evenly;
+	height: 110px;
+	background-color: #211804;
+}
+
+.nav-item {
+	font-family: Display;
+	font-size: 35px;
+	color: #f0f9ff;
+}
+a:link {
+	color: #f0f9ff;
+}
+a:visited {
+	color: #ff9a45;
+}
+a:hover {
+  color: #a1d2ff;
+}
+a:active {
+  color: #1a7f03;
+}
+
+#dark-light-mode {
+	margin: 7px;
+	background-color: #a1d2ff;
+	border: 1px solid #211804;
+	border-radius: 10px;
+	font-size: 30px;
+	cursor: pointer;
+}
+
+.index-container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	justify-content: space-around;
+	align-content: space-evenly;
+	margin: 10px;
+}
+
+
+.compositions-container {
+	display: grid;
+	grid-template-columns: repeat(3, 400px);
+    justify-content: space-evenly;
+    
+}
+
+.songs {
+	width: 90%;
+	height: 90%;
+	margin: 30px;
+	color: #6dabff;
+	font-family: Display;
+	font-size: 30px;
+}
+
+.performance-container {
+	display: grid;
+	grid-template-columns: repeat(2, 700px);
+	place-items: center;
+}
+
+.performance-header {
+	font-family: Display;
+	font-size: 30px;
+	color: #0C3D01;
+	text-align: center;
+}
+
+.performance-content {
+	font-family: Display;
+	font-size: 25px;
+	color: #1a7f03;
+	text-align: center;
+	margin-top: 0px;
+}
+
+#performance-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  height: 80%;
+}
+
+#textarea {
+	margin: 20px;
+	width: 90%;
+	height: 90%;
+}
+
+.performance-photos {
+	font-family: Display;
+	font-size: 20px;
+	color: #0C3D01;
+	text-align: center;
+
+}
+
+
+
+
+
