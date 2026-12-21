@@ -52,6 +52,7 @@ function showImage() {
         document.getElementById("previous").addEventListener("click", previousImage);
         window.addEventListener("resize", showImage);
 
+//Claude used to help me understand javascript filepath and responsive design for image carousel as well as troubleshooting
 
 
 
