@@ -17,21 +17,9 @@ h1 {
 	margin-bottom:30px;
 }
 
-.index-header {
-	font-family: Display;
-	font-size: 30px;
-	color: #971E06;
-}
-
-.index-info {
-	font-family: Display;
-	font-size: 30px;
-	color: #d95121;
-}
-
 .nav-bar {
 	display: grid;
-	grid-template-columns: repeat(4, 300px);
+	grid-template-columns: repeat(3, 1fr);
 	justify-content: space-evenly;
 	align-content: space-evenly;
 	height: 110px;
@@ -40,8 +28,9 @@ h1 {
 
 .nav-item {
 	font-family: Display;
-	font-size: 35px;
+	font-size: 20px;
 	color: #f0f9ff;
+	text-align: center;
 }
 a:link {
 	color: #f0f9ff;
@@ -56,18 +45,40 @@ a:active {
   color: #1a7f03;
 }
 
-#dark-light-mode {
-	margin: 7px;
-	background-color: #a1d2ff;
-	border: 1px solid #211804;
-	border-radius: 10px;
+h2.index-content {
+	font-family: Display;
 	font-size: 30px;
-	cursor: pointer;
+	color: #971E06;
+}
+
+p.index-content {
+	font-family: Display;
+	font-size: 30px;
+	color: #d95121;
+}
+
+.index-content:nth-child(1){
+	order: 3;
+}
+.index-content:nth-child(2){
+	order: 1;
+}
+.index-content:nth-child(3){
+	order: 4;
+}
+.index-content:nth-child(4){
+	order: 2;
+}
+.index-content:nth-child(5){
+	order: 5;
+}
+.index-content:nth-child(6){
+	order: 6;
 }
 
 .index-container {
 	display: grid;
-	grid-template-columns: repeat(2, 1fr);
+	grid-template-columns: 1fr;
 	justify-content: space-around;
 	align-content: space-evenly;
 	margin: 10px;
@@ -76,39 +87,52 @@ a:active {
 
 .compositions-container {
 	display: grid;
-	grid-template-columns: repeat(3, 400px);
+	grid-template-columns: 1fr;
     justify-content: space-evenly;
     
 }
 
 .songs {
-	width: 90%;
-	height: 90%;
+	width: 87%;
+	height: 87%;
 	margin: 30px;
 	color: #6dabff;
 	font-family: Display;
-	font-size: 30px;
+	font-size: 20px;
 }
 
 .performance-container {
 	display: grid;
-	grid-template-columns: repeat(2, 700px);
+	grid-template-columns: 1fr;
 	place-items: center;
 }
 
-.performance-header {
+h2.performance-content {
 	font-family: Display;
 	font-size: 30px;
 	color: #0C3D01;
 	text-align: center;
 }
 
-.performance-content {
+p.performance-content {
 	font-family: Display;
 	font-size: 25px;
 	color: #1a7f03;
 	text-align: center;
 	margin-top: 0px;
+}
+
+.performance-content:nth-child(1){
+	order: 1;
+}
+.performance-content:nth-child(2){
+	order: 3;
+}
+.performance-content:nth-child(3){
+	order: 2;
+}
+.performance-content:nth-child(4){
+	order: 4;
 }
 
 #performance-image {
@@ -133,12 +157,22 @@ a:active {
 
 }
 
+.photo-btn {
+	font-family: Display;
+	font-size: 30px;
+	background-color: #a1d2ff;
+	color: #f0f9ff;
+	border: 1px solid #211804;
+	cursor: pointer;
+}
 
 
 
-@media only screen and (min-width: 1000px)
+
+@media only screen and (min-width: 1000px) {
 
 h1 {
+	font-family: Display;
 	font-size: 5em;
 	color: #211804;
 	text-align: center;
@@ -151,15 +185,40 @@ h1 {
 	color: #971E06;
 }
 
-.index-info {
+h2.index-content {
+	font-family: Display;
+	font-size: 30px;
+	color: #971E06;
+}
+
+p.index-content {
 	font-family: Display;
 	font-size: 30px;
 	color: #d95121;
 }
 
+.index-content:nth-child(1){
+	order: 1;
+}
+.index-content:nth-child(2){
+	order: 2;
+}
+.index-content:nth-child(3){
+	order: 3;
+}
+.index-content:nth-child(4){
+	order: 4;
+}
+.index-content:nth-child(5){
+	order: 5;
+}
+.index-content:nth-child(6){
+	order: 6;
+}
+
 .nav-bar {
 	display: grid;
-	grid-template-columns: repeat(4, 300px);
+	grid-template-columns: repeat(3, 300px);
 	justify-content: space-evenly;
 	align-content: space-evenly;
 	height: 110px;
@@ -182,15 +241,6 @@ a:hover {
 }
 a:active {
   color: #1a7f03;
-}
-
-#dark-light-mode {
-	margin: 7px;
-	background-color: #a1d2ff;
-	border: 1px solid #211804;
-	border-radius: 10px;
-	font-size: 30px;
-	cursor: pointer;
 }
 
 .index-container {
@@ -224,19 +274,32 @@ a:active {
 	place-items: center;
 }
 
-.performance-header {
+h2.performance-content {
 	font-family: Display;
 	font-size: 30px;
 	color: #0C3D01;
 	text-align: center;
 }
 
-.performance-content {
+p.performance-content {
 	font-family: Display;
 	font-size: 25px;
 	color: #1a7f03;
 	text-align: center;
 	margin-top: 0px;
+}
+
+.performance-content:nth-child(1){
+	order: 1;
+}
+.performance-content:nth-child(2){
+	order: 2;
+}
+.performance-content:nth-child(3){
+	order: 3;
+}
+.performance-content:nth-child(4){
+	order: 4;
 }
 
 #performance-image {
@@ -259,6 +322,7 @@ a:active {
 	color: #0C3D01;
 	text-align: center;
 
+}
 }
 
 
